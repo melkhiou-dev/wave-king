@@ -1,0 +1,6 @@
+{
+  "name": "Wave Kings",
+  "description": "3D photorealistic jet ski racing game — Stage 1: Gerstner water, physics controls, and the Venice Grand Canal track.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

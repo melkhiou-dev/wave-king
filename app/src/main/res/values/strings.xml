@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wave Kings</string>
+    <string name="stage_badge">STAGE 1 · VENICE</string>
+    <string name="tap_to_ride">PRESS ANYTHING TO START</string>
+    <string name="speed_unit">KM/H</string>
+    <string name="lap_label">LAP</string>
+    <string name="time_label">TIME</string>
+    <string name="best_label">BEST</string>
+    <string name="steer_left">Steer left</string>
+    <string name="steer_right">Steer right</string>
+    <string name="throttle_label">Throttle</string>
+    <string name="brake_label">Brake or reverse</string>
+    <string name="camera_toggle">Cycle camera view</string>
+    <string name="reset_position">Reset jet ski to canal center</string>
+    <string name="audio_toggle">Toggle audio mute</string>
+    <string name="fork_notice">FORK · LAGOON OR CANAL</string>
+    <string name="air_time_format">AIR %.1fs</string>
+    <string name="lap_complete_format">LAP %d</string>
+    <string name="cam_chase">CHASE</string>
+    <string name="cam_wide">WIDE</string>
+    <string name="cam_action">SIDE</string>
+    <string name="controls_hint">WASD / Arrows · Touch · Gamepad</string>
+    <string name="gles_unavailable">OpenGL ES 3.0 is required to run Wave Kings.</string>
+</resources>
